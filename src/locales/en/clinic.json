@@ -1,0 +1,128 @@
+{
+  "name": "Pearl",
+  "address": "14 Pearl Street, Zamalek, Cairo (a made-up address)",
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Pearl Dental, home",
+    "main": "Main",
+    "menu": "Menu",
+    "close": "Close the menu",
+    "doctors": "Doctors",
+    "prices": "Prices",
+    "address": "Hours & address",
+    "language": "العربية",
+    "book": "Book a visit",
+    "bookShort": "Book"
+  },
+  "account": {
+    "title": "Account",
+    "open": "Account of {{name}}",
+    "signUp": "Create account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "appointments": "My appointments",
+    "desk": "The clinic's desk"
+  },
+  "services": {
+    "checkup": {
+      "name": "Check-up",
+      "text": "A full look, an X-ray if needed, and a written plan with prices."
+    },
+    "cleaning": {
+      "name": "Cleaning",
+      "text": "Tartar off, stains polished away, and gums checked."
+    },
+    "filling": {
+      "name": "Filling",
+      "text": "The decay comes out and a filling in your tooth's own colour goes in."
+    },
+    "root-canal": {
+      "name": "Root canal",
+      "text": "We clean the infected nerve so the tooth stays and the pain goes."
+    },
+    "crown": {
+      "name": "Zirconia crown",
+      "text": "A strong cover for a broken tooth or one with a big filling."
+    },
+    "extraction": {
+      "name": "Extraction",
+      "text": "For a tooth that can’t be saved, or a wisdom tooth with no room."
+    },
+    "implant": {
+      "name": "Implant",
+      "text": "A fixed tooth where one is missing: titanium root, zirconia top."
+    },
+    "whitening": {
+      "name": "Whitening",
+      "text": "A few shades lighter in one visit, with the gums protected."
+    },
+    "braces": {
+      "name": "Braces consultation",
+      "text": "Which kind suits you, how long it takes, and what it costs."
+    },
+    "kids": {
+      "name": "Children's check-up",
+      "text": "A slow, friendly first visit. Nothing starts until your child is ready."
+    }
+  },
+  "doctors": {
+    "omar": {
+      "name": "Dr Omar Shafei",
+      "field": "Cosmetic dentistry",
+      "text": "Matches a crown to its neighbours until you can’t find it yourself."
+    },
+    "karim": {
+      "name": "Dr Karim Mansour",
+      "field": "Fillings and root canals",
+      "text": "The one to see when it hurts at night. Explains each step before he does it."
+    },
+    "yassin": {
+      "name": "Dr Yassin Adel",
+      "field": "Children and braces",
+      "text": "Lets children count his teeth first. It is only fair."
+    },
+    "tarek": {
+      "name": "Dr Tarek Roshdy",
+      "field": "Surgery and implants",
+      "text": "Plans every implant on a 3D scan before the day itself."
+    }
+  },
+  "symptoms": {
+    "cold": "Hot or cold hurts",
+    "constant": "It aches all the time",
+    "broken": "It’s broken",
+    "bleeding": "The gum bleeds",
+    "missing": "It’s missing",
+    "wisdom": "It’s pushing or stuck",
+    "colour": "I don’t like its colour"
+  },
+  "teeth": {
+    "1": "front tooth",
+    "2": "side front tooth",
+    "3": "canine",
+    "4": "first premolar",
+    "5": "second premolar",
+    "6": "first molar",
+    "7": "second molar",
+    "8": "wisdom tooth",
+    "side": {
+      "1": "Upper right",
+      "2": "Upper left",
+      "3": "Lower left",
+      "4": "Lower right"
+    },
+    "full": "{{side}} {{name}}"
+  },
+  "duration": {
+    "half": "half an hour",
+    "hours_one": "1 hour",
+    "hours_two": "{{count}} hours",
+    "hours_few": "{{count}} hours",
+    "hours_other": "{{count}} hours",
+    "andHalf": "{{hours}} 30 min"
+  },
+  "footer": {
+    "demo": "This is a demo project. The clinic, its doctors, prices, address and phone number are all made up, and booking here does not reserve a real visit.",
+    "photos": "Photos: Unsplash"
+  }
+}

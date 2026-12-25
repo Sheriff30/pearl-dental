@@ -1,0 +1,82 @@
+{
+  "title": "Book a visit",
+  "service": "What do you need?",
+  "doctor": "With whom?",
+  "anyone": "Whoever is free first",
+  "when": "When suits you?",
+  "time": {
+    "earlier": "Earlier days",
+    "later": "Later days",
+    "today": "Today",
+    "day_zero": "{{day}}, nothing free",
+    "day_one": "{{day}}, {{count}} free time",
+    "day_other": "{{day}}, {{count}} free times",
+    "afternoon": "{{day}}, before five",
+    "evening": "{{day}}, five onwards",
+    "none": "Nothing is free this week. Try the next one.",
+    "failed": "The free times didn’t load. Check your connection.",
+    "retry": "Try again"
+  },
+  "ticket": {
+    "anyone": "First free dentist",
+    "anyoneText": "Pick a time to see who",
+    "noTime": "Your time",
+    "pickTime": "Pick a day and a time",
+    "tooth": ", for: {{tooth}}"
+  },
+  "form": {
+    "name": "Name",
+    "phone": "Mobile number",
+    "note": "Anything the dentist should know?",
+    "noteHint": "Allergies, medicines, a fear of needles…",
+    "nameError": "Enter your name",
+    "phoneError": "Enter a phone number, 8 digits or more",
+    "noteError": "Keep it under 500 characters",
+    "submit": "Book this time",
+    "sending": "Booking…",
+    "needTime": "Pick a time first",
+    "demo": "This is a demo: please don’t enter real medical details."
+  },
+  "failure": {
+    "taken": "Someone took that time a moment ago. Pick another one.",
+    "too_many": "This number already has three visits coming up. Cancel one to book another.",
+    "too_late": "It’s less than two hours away, so it can’t be changed here.",
+    "busy": "Too many bookings just now. Try again in a few minutes.",
+    "failed": "That didn’t go through. Check your connection and try again."
+  },
+  "done": {
+    "title": "You’re booked. See you then.",
+    "text": "This card is your appointment. Come five minutes early and bring nothing.",
+    "calendar": "Add to my calendar",
+    "mine": "My appointments",
+    "account": "Create an account to manage it",
+    "why": "With an account you can move or cancel this visit yourself. It joins your account by itself.",
+    "again": "Book another visit",
+    "event": "{{service}} with {{doctor}}"
+  },
+  "mine": {
+    "title": "My appointments",
+    "book": "Book a visit",
+    "none": "Nothing coming up. If it has been six months, it’s time for a check-up.",
+    "failed": "Your appointments didn’t load. Reload the page to try again.",
+    "past": "Before",
+    "move": "Change time",
+    "cancel": "Cancel",
+    "soon": "Less than two hours to go. Call us if something came up.",
+    "moveTitle": "Pick a new time",
+    "moveTo": "Move to {{day}}, {{time}}",
+    "cancelTitle": "Cancel this visit?",
+    "current": "{{service}}, {{day}} at {{time}}",
+    "cancelYes": "Yes, cancel it",
+    "cancelNo": "Keep it",
+    "cancelled": "The visit is cancelled.",
+    "moved": "Moved to {{day}}, {{time}}."
+  },
+  "status": {
+    "booked": "Booked",
+    "confirmed": "Confirmed by the clinic",
+    "done": "Done",
+    "missed": "Missed",
+    "cancelled": "Cancelled"
+  }
+}

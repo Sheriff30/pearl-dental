@@ -1,0 +1,52 @@
+{
+  "title": "The clinic's desk",
+  "demo": "You’re trying the desk with made-up patients. Change anything you like: it resets when you reload.",
+  "tabs": {
+    "day": "Appointments",
+    "hours": "Working hours"
+  },
+  "day": {
+    "before": "The day before",
+    "after": "The day after",
+    "today": "Today"
+  },
+  "figures": {
+    "all": "Visits",
+    "waiting": "To confirm",
+    "money": "Expected"
+  },
+  "off": {
+    "title": "Off that day:"
+  },
+  "hours": {
+    "text": "Changes are saved as you make them, and the site offers the new times at once.",
+    "off": "Off",
+    "from": "from",
+    "to": "to",
+    "span": "{{from}} to {{to}}"
+  },
+  "empty": "No visits.",
+  "failed": "The day didn’t load. Reload the page to try again.",
+  "card": {
+    "service": "Treatment",
+    "doctor": "Doctor",
+    "price": "Price",
+    "tooth": "Tooth",
+    "status": "Status",
+    "note": "Note"
+  },
+  "status": {
+    "booked": "Waiting for confirmation",
+    "confirmed": "Confirmed",
+    "done": "Came",
+    "missed": "Didn’t come",
+    "cancelled": "Cancelled"
+  },
+  "action": {
+    "booked": "Reopen",
+    "confirmed": "Confirm",
+    "cancelled": "Cancel the visit",
+    "done": "Mark as came",
+    "missed": "Mark as didn’t come"
+  }
+}

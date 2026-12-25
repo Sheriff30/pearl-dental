@@ -1,0 +1,114 @@
+{
+  "hero": {
+    "title": "Press the tooth that hurts",
+    "text": "Tell us how it feels. We’ll show you what it probably needs, what it costs, and who can see you first.",
+    "map": "Your teeth, as you see them in a mirror",
+    "left": "Left",
+    "right": "Right"
+  },
+  "rx": {
+    "empty": "Pick a tooth from the mouth. If nothing hurts, that’s a check-up, and a good day.",
+    "feel": "What’s wrong with it?",
+    "likely": "You probably need",
+    "sure": "The dentist confirms it after looking, before anything starts.",
+    "book": "Book this visit",
+    "first": "First free: {{doctor}}, {{day}} at {{time}}",
+    "looking": "Looking for the first free time…",
+    "pick": "Pick a time on the next page.",
+    "urgent": "A swollen face, a fever, or trouble swallowing or breathing can’t wait for an appointment: go to an emergency department."
+  },
+  "doctors": {
+    "title": "Four dentists, and one of them is free soon",
+    "text": "Press a time and it’s yours. These are the real free ones.",
+    "today": "Free today",
+    "next": "Next free on {{day}}"
+  },
+  "prices": {
+    "title": "Know the bill before you sit down",
+    "text": "Tick what you need and it adds up by itself. The price you see is the price you pay.",
+    "bill": "Your bill",
+    "total": "Total",
+    "empty": "Nothing ticked yet.",
+    "time_one": "{{count}} visit, about {{time}} in the chair",
+    "time_other": "{{count}} treatments, about {{time}} in the chair",
+    "book": "Book: {{service}}"
+  },
+  "visit": {
+    "title": "Your first half hour, minute by minute",
+    "minute": "Minute {{minute}}",
+    "unit": "min",
+    "arrive": {
+      "title": "You sit down. Briefly.",
+      "text": "Your time is yours: nobody else is booked into it, so the wait is as short as your coat takes to hang."
+    },
+    "look": {
+      "title": "A look, and only a look",
+      "text": "The dentist checks every tooth and tells you what he sees as he goes. No tools running."
+    },
+    "scan": {
+      "title": "The X-ray, explained",
+      "text": "You see the same picture he does. He points at the problem, so you’re not taking his word for it."
+    },
+    "leave": {
+      "title": "You leave with a plan",
+      "text": "On paper: what’s needed now, what can wait, and what each costs. Then you decide, at home."
+    }
+  },
+  "implant": {
+    "title": "What an implant really is",
+    "photo": "A model of an implant standing between two natural teeth",
+    "book": "Book an implant visit",
+    "crown": {
+      "title": "The crown",
+      "text": "The part you see and bite with. Made of zirconia, in the colour of the teeth beside it."
+    },
+    "joint": {
+      "title": "The connector",
+      "text": "Joins the crown to the screw, level with the gum."
+    },
+    "screw": {
+      "title": "The screw",
+      "text": "Titanium, in place of the root. It goes in under local anaesthetic."
+    },
+    "bone": {
+      "title": "The bone",
+      "text": "Grows around the screw over a few months. That is what makes the tooth steady."
+    }
+  },
+  "questions": {
+    "title": "The things people ask at the door",
+    "pain": {
+      "q": "Will it hurt?",
+      "a": "Numbing gel goes on before the needle, and we wait until it works. Raise your hand at any point and we stop."
+    },
+    "price": {
+      "q": "Can the price change halfway?",
+      "a": "Not without you. If the X-ray shows something new, we stop, tell you the new price, and wait for your answer."
+    },
+    "late": {
+      "q": "What if I need to change my appointment?",
+      "a": "Open “My appointments” and move or cancel it yourself, up to two hours before. No call, no fee."
+    },
+    "kids": {
+      "q": "When should a child first come?",
+      "a": "Around the first birthday, or when the first tooth shows. The visit is mostly about getting to know the chair."
+    },
+    "often": {
+      "q": "How often do I need a check-up?",
+      "a": "Every six months suits most people. After the first visit the dentist tells you if you need more, or less."
+    },
+    "insurance": {
+      "q": "Do you take cards or insurance?",
+      "a": "Cash and cards. For insurance, we give you a stamped bill to send to your company."
+    }
+  },
+  "closing": {
+    "title": "Come and laugh with your mouth open",
+    "address": "14 Pearl Street, Zamalek, Cairo",
+    "book": "Book a visit",
+    "open": "Open now, until {{time}}",
+    "shut": "Closed right now. Booking is always open.",
+    "hours": "Opening hours",
+    "off": "Closed"
+  }
+}
