@@ -2,7 +2,7 @@
 
 A dental clinic's website where you press the tooth that hurts, see what it probably needs and what it costs, and book the first free dentist. In Arabic and English.
 
-**Live URL:** not deployed yet
+**Live URL:** https://pearl-dental-xi.vercel.app
 
 A demo project: the clinic, its doctors, prices and address are made up.
 
