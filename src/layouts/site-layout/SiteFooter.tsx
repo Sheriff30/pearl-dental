@@ -39,6 +39,9 @@ export const SiteFooter: FC = () => {
             {t('footer.photos')}
           </a>
         </p>
+        <p lang="en" dir="ltr" className="type-small">
+          Made with love by Sherif Fouad
+        </p>
       </div>
     </footer>
   );
